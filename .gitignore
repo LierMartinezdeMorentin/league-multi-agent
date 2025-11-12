@@ -1,0 +1,20 @@
+
+# Virtual environment
+league_env/
+
+# PyCache and Python files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Stable-Baselines3 models and logs (optional - you might want to keep some)
+models/
+logs/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
